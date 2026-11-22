@@ -1,5 +1,11 @@
 # Web Change Alert
 
+<!-- LIVE-LINK:START -->
+<p align="center">
+  <a href="https://minwoo19930301.github.io/web-change-alert/"><img alt="바로 가기: minwoo19930301.github.io/web-change-alert" src="https://img.shields.io/badge/%E2%96%B6%20%EB%B0%94%EB%A1%9C%20%EA%B0%80%EA%B8%B0-minwoo19930301.github.io%2Fweb--change--alert-ff5a5f?style=for-the-badge"></a>
+</p>
+<!-- LIVE-LINK:END -->
+
 [![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Published-blue?style=for-the-badge&logo=googlechrome)](https://chromewebstore.google.com/detail/jcfhchhliffpofclnhhjjdjakinpmfmc)
 
 Watch one exact part of a page and get told the moment it changes — on your phone, not only on the machine you are sitting at.
@@ -39,7 +45,6 @@ Checks run inside your own browser. That is the point: pages behind a login work
 
 - **Get Pro:** https://minwoo19930301.github.io/web-change-alert/  
 - **Free Store Listing:** https://chromewebstore.google.com/detail/jcfhchhliffpofclnhhjjdjakinpmfmc  
-
 
 Pro is a **separate extension**, not an in-app purchase. This free version stays exactly as it is —
 nothing that used to be free was moved behind a paywall, and the free package contains no Pro code
